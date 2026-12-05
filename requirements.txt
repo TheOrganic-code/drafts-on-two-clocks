@@ -1,0 +1,3 @@
+# The supplied Colab environment (PyTorch + Transformers) is sufficient.
+# Add any extra dependencies your implementation needs below.
+# (No additional runtime dependencies are required by this submission.)
